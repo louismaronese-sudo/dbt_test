@@ -18,7 +18,7 @@ final as (
         orders.order_id,
         orders.customer_id,
         orders.order_date,
-        orders.status,
+        orders.order_status,
         payments.payment_amount
     
 
