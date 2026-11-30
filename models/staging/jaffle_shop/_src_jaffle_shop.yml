@@ -1,5 +1,6 @@
 sources:
   - name: jaffle_shop
+    description: Raw data
     database: dbt-tutorial
     schema: jaffle_shop
     config: 
@@ -14,6 +15,14 @@ sources:
 
     tables:
       - name: customers
+        description: raw data for customers
         config: 
           freshness: null
+        columns:
+          - name: id # TEST uniqueness on id
+            data_tests:
+            - unique
+            - not_null          
+          
       - name: orders
+        description: raw data for orders
